@@ -5,7 +5,8 @@ assets = {}
 animation_options = {
 	"chest.png": {"frames": 5, "x": 210, "y": 159, "max_ticks": 5},
 	"campfire.png": {"frames": 18, "x": 91, "y": 169, "max_ticks": 2},
-	"npc_1.png": {"frames": 5, "x": 70, "y": 128, "max_ticks": 6}
+	"npc_1.png": {"frames": 5, "x": 70, "y": 128, "max_ticks": 6},
+	"seaweed.png": {"frames": 8, "x": 51, "y": 177, "max_ticks": 6}
 }
 
 def loadAssets(path):
